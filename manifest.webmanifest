@@ -1,0 +1,14 @@
+{
+  "name": "Robo — путь проекта",
+  "short_name": "Robo",
+  "description": "Офлайн-помощник школьника от выбора темы до защиты проекта.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#f6f7fb",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
